@@ -1,0 +1,6 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+tmdb_key.txt
+.DS_Store
